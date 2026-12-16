@@ -1,7 +1,7 @@
 ### Phase 1: Project organization and cleanup
 To-do:
-- [ ]  split up the HTML, CSS, & JS into separate files
-- [ ] Create dedicated css/ and js/ directories.
+- [x]  split up the HTML, CSS, & JS into separate files
+- [x] Create dedicated css/ and js/ directories.
 - [ ] Move employee roster data into its own JavaScript file.
 - [ ] Remove duplicate and overridden CSS declarations.
 - [ ] Organize JavaScript into logical functions.
