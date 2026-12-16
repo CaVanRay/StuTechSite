@@ -4,6 +4,33 @@ A web-based dashboard for displaying the weekly Student Tech schedule, including
 
 The current implementation started as an AI-generated prototype created by Nic to establish the desired appearance and functionality. The goal of this project is to clean up, refactor, and expand upon that prototype to create a reliable, maintainable scheduling application.
 
+## Project structure
+
+- `index.html` — page content and script/style references
+- `css/style.css` — all page styling
+- `js/roster.js` — weekly employee shift data
+- `js/weather.js` — College Station weather lookup
+- `js/app.js` — clock, schedule display, timeline, and pagination
+
+## Updating the roster
+
+Edit `js/roster.js`.
+
+Each shift uses this format:
+
+```js
+["Employee name", startMinutes, endMinutes]
+```
+
+Times are minutes after midnight. For example:
+
+- `480` = 8:00 AM
+- `540` = 9:00 AM
+- `780` = 1:00 PM
+- `1020` = 5:00 PM
+
+The day keys are `Mon`, `Tue`, `Wed`, `Thu`, and `Fri`.
+
 # Design Reference
 
 The following screenshots represent the intended appearance and general layout of the application. They should be used as a visual reference during development, but the implementation can be improved as needed.
