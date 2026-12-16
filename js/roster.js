@@ -1,6 +1,17 @@
+/*
+ * WEEKLY ROSTER DATA
+ *
+ * Each shift is stored as:
+ * [employee name, start time, end time]
+ *
+ * Times are minutes after midnight:
+ * 8:00 AM = 480
+ * 5:00 PM = 1020
+ *
+ * Update the shifts below when the weekly schedule changes.
+ */
 
 var week = {
-
     "Mon": [
         ["Nik", 480, 1020],
         ["Christian", 540, 1020],
@@ -39,5 +50,4 @@ var week = {
         ["Camilo", 480, 840],
         ["Johan", 540, 780]
     ]
-
 };
