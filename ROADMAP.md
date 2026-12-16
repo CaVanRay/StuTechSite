@@ -2,11 +2,11 @@
 To-do:
 - [x]  split up the HTML, CSS, & JS into separate files
 - [x] Create dedicated css/ and js/ directories.
-- [ ] Move employee roster data into its own JavaScript file.
-- [ ] Remove duplicate and overridden CSS declarations.
-- [ ] Organize JavaScript into logical functions.
-- [ ] Add descriptive comments where functionality isn't immediately obvious.
-- [ ] Establish consistent naming conventions for variables, functions, and CSS classes.
+- [x] Move employee roster data into its own JavaScript file.
+- [x] Remove duplicate and overridden CSS declarations.
+- [x] Organize JavaScript into logical functions.
+- [x] Add descriptive comments where functionality isn't immediately obvious.
+- [x] Establish consistent naming conventions for variables, functions, and CSS classes.
 
 ---
 
