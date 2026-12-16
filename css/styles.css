@@ -1,1 +1,203 @@
+/* =========================================
+   BASE
+========================================= */
 
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #ebe9e4;
+    color: #251d20;
+    font: clamp(16px, 2.4vmin, 32px)/1.35 Arial, sans-serif;
+}
+
+main {
+    max-width: 1100px;
+    min-height: 100vh;
+    margin: auto;
+    padding: 4%;
+    background: #fff;
+}
+
+header {
+    padding: 1.5em;
+    color: #fff;
+    background: #500000;
+    border-radius: 1em;
+}
+
+small,
+label {
+    font-size: .7em;
+    font-weight: bold;
+    letter-spacing: .09em;
+    text-transform: uppercase;
+}
+
+h1 {
+    margin: .4em 0;
+    font: bold 2.45em/1.06 Georgia, serif;
+}
+
+h2 {
+    margin: .25em 0 .6em;
+    font: normal 1.65em Georgia, serif;
+}
+
+p {
+    margin: .4em 0;
+}
+
+#date {
+    margin-bottom: .5em;
+}
+
+#clock {
+    font-size: 2em;
+    font-variant-numeric: tabular-nums;
+}
+
+#weather {
+    float: right;
+    margin-top: 1em;
+    text-align: right;
+}
+
+section {
+    padding: 1em 0;
+    border-bottom: 1px solid #9d8787;
+}
+
+#current {
+    color: #500000;
+    font-size: 1.3em;
+    font-weight: bold;
+}
+
+#next {
+    color: #554b50;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 1em;
+    color: #453a3a;
+    font-size: .78em;
+}
+
+/* =========================================
+   DAILY SCHEDULE TIMELINE
+========================================= */
+
+#hours {
+    display: flex;
+    justify-content: space-between;
+    color: #500000;
+    font-size: .78em;
+    font-weight: bold;
+}
+
+#hours span:last-child {
+    text-align: right;
+}
+
+.row {
+    display: block;
+    padding: .65em 0;
+    border-top: 2px solid #d5c7c7;
+}
+
+.rowhead {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: .6em;
+}
+
+.rowhead > b {
+    font-size: 1.22em;
+}
+
+.periods {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4em;
+}
+
+.period {
+    padding: 0;
+    color: #500000;
+    font-size: .98em;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+
+.period + .period::before {
+    color: #866b6b;
+    content: " / ";
+}
+
+.track {
+    position: relative;
+    height: 1em;
+    margin-top: .3em;
+    overflow: hidden;
+    background-color: #f2e9e9;
+    background-image: linear-gradient(
+        to right,
+        #c5acad 2px,
+        transparent 2px
+    );
+    border-radius: .18em;
+}
+
+.bar {
+    position: absolute;
+    height: 100%;
+    background: #500000;
+    border-radius: .16em;
+}
+
+/* =========================================
+   RESPONSIVE LAYOUT
+========================================= */
+
+@media (max-width: 680px) {
+    .rowhead {
+        display: block;
+    }
+
+    .periods {
+        margin-top: .15em;
+    }
+
+    #hours {
+        font-size: .7em;
+    }
+}
+
+@media (max-width: 540px) {
+    .times {
+        display: block;
+        float: none;
+    }
+}
+
+@media (max-width: 520px) {
+    #weather {
+        float: none;
+        margin-top: .5em;
+        text-align: left;
+    }
+
+    header {
+        padding: 1.1em;
+    }
+
+    h1 {
+        font-size: 2em;
+    }
+}
